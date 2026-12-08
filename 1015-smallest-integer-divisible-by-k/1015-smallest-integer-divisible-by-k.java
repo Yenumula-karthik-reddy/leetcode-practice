@@ -1,5 +1,6 @@
 class Solution {
     public int smallestRepunitDivByK(int k) {
+        if(k%2==0||k%5==0) return -1;
         int n=0;
             for (int i = 1; i <= k; i++) {
             n = (n * 10 + 1) % k;
